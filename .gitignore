@@ -1,0 +1,24 @@
+# Reference documents (local only)
+references/
+
+# Release artifacts
+dist/
+
+# Developer-only tools (local only, not for public distribution)
+tools/
+
+# Headless / regression tests (local only)
+tests/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Blender
+*.blend1
+
+# Claude Code
+.claude/
+
+# linkmap
+*.client
