@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+id = "viewport_shadow_sync_a2"
+version = "0.1.0"
+name = "ViewportShadowSyncA2"
+tagline = "Sync a light object's orientation to Workbench viewport shadows"
+maintainer = "a2d4f3s1"
+type = "add-on"
+tags = ["3D View", "Lighting"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 a2d4f3s1"]
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+]
